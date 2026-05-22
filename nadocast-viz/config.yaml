@@ -1,0 +1,51 @@
+# nadocast-viz configuration
+
+# Base URL for nadocast data server
+base_url: "http://data.nadocast.com"
+
+# Output directory for generated PNGs
+output_dir: "./output"
+
+# Image resolution (dots per inch) - 150 is good quality, 300 is print quality
+dpi: 150
+
+# Figure size in inches [width, height]
+figure_size: [18, 11]
+
+# Map extent [west, east, south, north] - CONUS default
+map_extent: [-123, -68, 23, 51]
+
+# Map style
+map:
+  background_color: "#0d1117"       # near-black background
+  ocean_color: "#0d1b2a"            # dark navy for ocean/lakes
+  land_color: "#111820"             # very dark land
+  state_line_color: "#4a5568"       # medium gray state borders
+  state_line_width: 0.8
+  country_line_color: "#718096"     # slightly brighter for country borders
+  country_line_width: 1.2
+  county_line_color: "#2d3748"      # subtle county lines (optional)
+  county_line_width: 0.3
+  show_counties: false              # set true to draw county outlines
+  label_color: "#e2e8f0"           # near-white labels
+  label_fontsize: 9
+  title_fontsize: 13
+  title_color: "#f7fafc"
+
+# Color maps per variable type (matplotlib colormap names or "custom")
+colormaps:
+  probability: "YlOrRd"            # yellow-orange-red for probabilities
+  reflectivity: "NWSRef"           # will fall back to "Spectral_r"
+  wind: "plasma"
+  default: "viridis"
+
+# Contour/fill settings
+plot:
+  alpha: 0.82                       # overlay transparency
+  levels: 20                        # number of contour levels
+  extend: "max"                     # extend colorbar arrow direction
+
+# Webhook (fill in later)
+webhook:
+  url: ""
+  enabled: false

@@ -1,0 +1,11 @@
+requests
+cfgrib
+xarray
+numpy
+matplotlib
+cartopy
+Pillow
+pyyaml
+eccodes
+beautifulsoup4
+lxml
